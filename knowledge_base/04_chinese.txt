@@ -1,0 +1,26 @@
+CATEGORY: Chinese
+DESCRIPTION: Indo-Chinese soups, starters, noodles and fried rice
+
+BRCM RESTAURANT - CHINESE (INDO-CHINESE) MENU (SAMPLE DATA)
+
+SOUPS
+Veg Manchow Soup (Veg) - 150 rupees.
+Chicken Manchow Soup (Non-veg) - 180 rupees.
+Hot and Sour Soup - Veg 150 rupees, Chicken 180 rupees.
+
+CHINESE STARTERS
+Chilli Paneer Dry (Veg) - 260 rupees. Spicy.
+Crispy Corn (Veg) - 210 rupees. Mildly spicy.
+Veg Spring Rolls (Veg) - 190 rupees.
+Chilli Chicken Dry (Non-veg) - 290 rupees. Spicy.
+
+NOODLES AND FRIED RICE
+Veg Hakka Noodles (Veg, vegan) - 210 rupees.
+Chicken Hakka Noodles (Non-veg) - 250 rupees.
+Schezwan Noodles - Veg 230 rupees, Chicken 270 rupees. Spicy.
+Veg Fried Rice (Veg) - 200 rupees.
+Chicken Fried Rice (Non-veg) - 240 rupees.
+
+CHINESE MAIN COURSE
+Veg Manchurian Gravy (Veg) - 230 rupees.
+Chilli Chicken Gravy (Non-veg) - 300 rupees.

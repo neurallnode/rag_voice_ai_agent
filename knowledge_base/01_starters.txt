@@ -1,0 +1,21 @@
+CATEGORY: Starters
+DESCRIPTION: Veg and non-veg tandoori starters and kebabs
+
+BRCM RESTAURANT - STARTERS MENU (SAMPLE DATA)
+
+VEG STARTERS
+Paneer Tikka (Veg) - 280 rupees. Cottage cheese marinated in spiced yogurt, grilled in the tandoor. Bestseller.
+Hara Bhara Kebab (Veg) - 220 rupees. Spinach and green pea patties. Mild.
+Tandoori Mushroom (Veg) - 250 rupees. Medium spicy.
+Dahi Ke Kebab (Veg) - 240 rupees. Soft hung-curd patties. Mild.
+
+NON-VEG STARTERS
+Chicken Tikka (Non-veg) - 320 rupees. Bestseller.
+Tandoori Chicken (Non-veg) - Half 300 rupees, Full 540 rupees.
+Chicken 65 (Non-veg) - 290 rupees. Spicy.
+Fish Amritsari (Non-veg) - 360 rupees. Crispy fried fish.
+Mutton Seekh Kebab (Non-veg) - 380 rupees.
+
+PLATTERS
+Veg Platter for 4 people - 699 rupees.
+Non-veg Platter for 4 people - 899 rupees.

@@ -1,0 +1,13 @@
+CATEGORY: Street Food
+DESCRIPTION: Mumbai and Delhi style street food
+
+BRCM RESTAURANT - STREET FOOD MENU (SAMPLE DATA)
+
+STREET FOOD
+Pav Bhaji (Veg) - 180 rupees. Extra pav - 30 rupees.
+Pani Puri, 6 pieces (Veg) - 80 rupees.
+Dahi Puri (Veg) - 110 rupees.
+Sev Puri (Veg) - 100 rupees.
+Chole Bhature (Veg) - 190 rupees.
+Vada Pav, 2 pieces (Veg) - 70 rupees.
+Street food is served only after 4 PM.

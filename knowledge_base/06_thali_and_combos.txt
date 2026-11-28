@@ -1,0 +1,15 @@
+CATEGORY: Thali & Combos
+DESCRIPTION: Thalis, lunch buffet and meal combos
+
+BRCM RESTAURANT - THALI, COMBOS AND BUFFET (SAMPLE DATA)
+
+THALI AND COMBOS
+Veg Thali - 320 rupees. Includes one paneer dish, dal, one seasonal vegetable, rice, 2 butter rotis, salad, raita and gulab jamun.
+Non-Veg Thali - 420 rupees. Includes butter chicken, dal, rice, 2 butter rotis, salad, raita and gulab jamun.
+Mini Meal Combo - 249 rupees. Any one dal or curry with rice or 2 rotis and a soft drink. Weekdays only.
+
+LUNCH BUFFET
+Lunch buffet runs Monday to Friday, 12:30 PM to 3:30 PM.
+Adult price - 449 rupees per person, veg and non-veg.
+Children under 10 years - 249 rupees.
+Includes 2 starters, 5 main course dishes, rice, breads, salad and 2 desserts.

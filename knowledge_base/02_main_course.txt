@@ -1,0 +1,30 @@
+CATEGORY: Main Course
+DESCRIPTION: North Indian curries, dal and Indian breads
+
+BRCM RESTAURANT - MAIN COURSE MENU (SAMPLE DATA)
+
+VEG MAIN COURSE
+Paneer Butter Masala (Veg) - 290 rupees. Mild and creamy. Most ordered veg dish.
+Dal Makhani (Veg) - 240 rupees. Slow cooked overnight.
+Kadai Paneer (Veg) - 280 rupees. Medium spicy.
+Malai Kofta (Veg) - 270 rupees. Mild and sweet.
+Chole Masala (Veg, vegan) - 210 rupees.
+Mix Veg (Veg) - 220 rupees.
+Yellow Dal Tadka (Veg) - 190 rupees. Vegan if requested without ghee.
+
+NON-VEG MAIN COURSE
+Butter Chicken (Non-veg) - 340 rupees. Mild and creamy. Most ordered dish overall.
+Chicken Tikka Masala (Non-veg) - 340 rupees. Medium spicy.
+Kadai Chicken (Non-veg) - 330 rupees. Spicy.
+Mutton Rogan Josh (Non-veg) - 420 rupees. Medium spicy.
+Fish Curry (Non-veg) - 380 rupees. Coastal style, spicy.
+Egg Curry (Non-veg) - 220 rupees.
+
+INDIAN BREADS
+Tandoori Roti - 30 rupees.
+Butter Roti - 40 rupees.
+Plain Naan - 50 rupees.
+Butter Naan - 60 rupees.
+Garlic Naan - 75 rupees.
+Cheese Naan - 110 rupees.
+Lachha Paratha - 65 rupees.

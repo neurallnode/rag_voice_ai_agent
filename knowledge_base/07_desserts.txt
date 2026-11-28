@@ -1,0 +1,12 @@
+CATEGORY: Desserts
+DESCRIPTION: Indian sweets and desserts
+
+BRCM RESTAURANT - DESSERTS MENU (SAMPLE DATA)
+
+DESSERTS
+Gulab Jamun, 2 pieces - 90 rupees.
+Rasmalai, 2 pieces - 120 rupees. Contains almonds.
+Gajar Halwa - 140 rupees. Available only from November to February.
+Chocolate Brownie with Ice Cream - 180 rupees. Contains egg.
+Kulfi Falooda - 160 rupees.
+Ice Cream, 2 scoops - 110 rupees. Vanilla, chocolate or butterscotch.

@@ -1,0 +1,23 @@
+CATEGORY: Beverages
+DESCRIPTION: Lassi, chai, coffee, mocktails and cold drinks
+
+BRCM RESTAURANT - BEVERAGES MENU (SAMPLE DATA)
+
+LASSI AND CHAAS
+Sweet Lassi or Salted Lassi - 90 rupees.
+Mango Lassi - 120 rupees. Bestseller.
+Masala Chaas - 60 rupees.
+
+HOT DRINKS
+Masala Chai - 50 rupees.
+Filter Coffee - 70 rupees.
+
+COLD DRINKS AND MOCKTAILS
+Fresh Lime Soda - 80 rupees. Sweet or salted.
+Cold Coffee - 140 rupees.
+Cold Coffee with Ice Cream - 170 rupees.
+Virgin Mojito - 150 rupees.
+Watermelon Cooler - 140 rupees. Seasonal.
+Soft drinks - 60 rupees.
+Packaged drinking water, 1 litre - 30 rupees.
+We do not serve alcohol.

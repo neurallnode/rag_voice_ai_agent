@@ -1,0 +1,62 @@
+CATEGORY: Restaurant Info
+DESCRIPTION: Timings, location, booking, delivery, offers and policies
+
+BRCM RESTAURANT - RESTAURANT INFORMATION (SAMPLE DATA FOR DEMO - fictional restaurant)
+
+ABOUT US
+BRCM Restaurant is a family restaurant serving North Indian, Chinese and street food. We opened in 2018.
+We serve both vegetarian and non-vegetarian food, cooked in separate kitchens.
+Seating capacity is 80 guests, including a rooftop section for 30 guests.
+
+LOCATION AND CONTACT
+Address: 2nd Floor, Sunshine Plaza, FC Road, Pune 411004 (sample address). Landmark: opposite City Book Store.
+Phone for reservations and orders: 98765 43210 (sample number).
+Parking: free two-wheeler parking. Car parking is in the paid public lot next door.
+
+TIMINGS
+Monday to Thursday: 12 PM to 11 PM.
+Friday to Sunday: 12 PM to 11:30 PM.
+Kitchen closes 30 minutes before closing time.
+We are open on all public holidays, except Holi and Diwali day.
+
+RECOMMENDATIONS
+First time visitors: Paneer Tikka or Chicken Tikka as a starter, then Butter Chicken or Paneer Butter Masala with Garlic Naan, and Rasmalai for dessert.
+Mild food for kids: Paneer Butter Masala, Butter Chicken, Malai Kofta, Cheese Naan, Mango Lassi.
+Spicy food lovers: Chicken 65, Chilli Paneer, Schezwan Noodles, Fish Curry, Kadai Chicken.
+Jain food: available on request for most veg dishes, made without onion, garlic and root vegetables.
+Any dish can be made mild, medium or spicy on request.
+
+DIETARY AND ALLERGY INFORMATION
+Vegan options: Yellow Dal Tadka without ghee, Chole Masala, Veg Hakka Noodles, Tandoori Roti.
+Gluten: naan, roti, noodles, pav and bhature contain wheat. Rice dishes and most curries are gluten free, but our kitchen handles wheat.
+Nuts: Paneer Butter Masala, Butter Chicken, Malai Kofta and Rasmalai contain cashew or almond.
+Please tell the staff about any allergy before ordering.
+
+RESERVATIONS
+Table booking: call 98765 43210 or book at the counter. Booking is free.
+We hold a reserved table for 15 minutes after the booking time.
+Groups of more than 10 people should book at least one day in advance.
+Rooftop seating can be reserved only on Friday, Saturday and Sunday.
+Private rooftop party for up to 40 guests: minimum bill 15000 rupees.
+
+DELIVERY AND TAKEAWAY
+Home delivery within 5 km through our phone number and on Swiggy and Zomato.
+Direct phone orders: free delivery above 499 rupees. Below that, the delivery charge is 40 rupees.
+Average delivery time is 35 to 45 minutes.
+Takeaway orders are ready in about 20 minutes. Packing charge is 20 rupees per order.
+
+PAYMENTS
+We accept cash, UPI, debit cards and credit cards. No cheques.
+All menu prices include GST. No service charge is added to the bill.
+
+OFFERS
+Weekday offer: 15 percent off the total bill, Monday to Thursday, 3 PM to 7 PM, dine-in only.
+Birthday offer: free dessert for the birthday person with a valid ID, dine-in only.
+Student offer: 10 percent off with a valid college ID, Monday to Friday.
+Offers cannot be combined with each other or with the lunch buffet.
+
+POLICIES
+Outside food and drinks are not allowed, except birthday cakes. Cake cutting is free.
+Pets are allowed only in the rooftop section.
+The restaurant is wheelchair accessible through the lift.
+If a dish is not good, tell the staff and we will replace it free of charge.

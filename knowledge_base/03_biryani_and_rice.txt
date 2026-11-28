@@ -1,0 +1,17 @@
+CATEGORY: Biryani & Rice
+DESCRIPTION: Dum biryanis and rice dishes
+
+BRCM RESTAURANT - BIRYANI AND RICE MENU (SAMPLE DATA)
+
+BIRYANI
+Veg Dum Biryani (Veg) - 260 rupees.
+Paneer Biryani (Veg) - 290 rupees.
+Chicken Dum Biryani (Non-veg) - 320 rupees. Bestseller.
+Egg Biryani (Non-veg) - 250 rupees.
+Mutton Dum Biryani (Non-veg) - 400 rupees.
+All biryanis come with raita and salan. Family pack biryani (serves 3 to 4): add 350 rupees to the single price.
+
+RICE
+Jeera Rice (Veg) - 160 rupees.
+Steamed Rice (Veg) - 130 rupees.
+Curd Rice (Veg) - 170 rupees.
